@@ -1,0 +1,5 @@
+{
+  "name": "Bumblebee Image Editor",
+  "description": "Editor gambar yang didukung AI menggunakan Gemini. Sediakan gambar referensi dan perintah teks untuk menghasilkan gambar baru yang telah diedit dengan antarmuka pengguna yang terinspirasi oleh Bumblebee dari Transformers.",
+  "requestFramePermissions": []
+}
